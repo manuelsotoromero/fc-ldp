@@ -47,8 +47,7 @@ Actualizado al: 23 de diciembre de 2026
     	<td>
     		<a href="https://drive.google.com/file/d/1S6_ylZonuIp9cmPcAgSmmBWC9BHuh-f9/view?usp=drive_link" target="_blank">
     			Boletín 01
-    		</a><!--<br><br>
-    		Lab. Sesión 01-->
+    		</a>
     	</td>
 </table>
 
