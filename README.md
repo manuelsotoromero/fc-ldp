@@ -1,6 +1,6 @@
 # Lenguajes de Programación
 
-<img src="imagenes/lambda.png" align="right" width="29%" hspace="20" vspace="20">
+<img src="imagenes/lambda.png" align="right" width="28%" hspace="20" vspace="20">
 
 Manuel Soto Romero
 
