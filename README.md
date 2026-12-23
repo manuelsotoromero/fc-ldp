@@ -49,6 +49,7 @@ Actualizado al: 23 de diciembre de 2026
     			Boletín 01
     		</a>
     	</td>
+    </tr>
 </table>
 
 <!--
