@@ -1,44 +1,85 @@
 # Lenguajes de Programación
 
-<img src="imagenes/lambda.png" align="right" width="30%">
+<img src="imagenes/lambda.png" align="right" width="29%" hspace="20" vspace="20">
 
-La teoría de lenguajes de programación es un área de las ciencias de la computación dedicada al estudio de los fundamentos matemáticos y computacionales que permiten definir, interpretar y razonar sobre los lenguajes de programación. A través de conceptos como la sintaxis, la semántica y los sistemas de tipos, estudia cómo se representa el significado de los programas, cómo se evalúan sus expresiones y qué propiedades pueden establecerse sobre su comportamiento. Estos fundamentos permiten comprender los principios que sustentan el diseño y la implementación de los lenguajes de programación.
+Manuel Soto Romero
 
-Este curso ofrece una introducción a los fundamentos teóricos y prácticos de los lenguajes de programación, abordando conceptos como el cálculo lambda, los modelos de evaluación, los ambientes, la memoria, el estado y los sistemas de tipos. A lo largo del semestre, las personas estudiantes explorarán cómo se representa y ejecuta un programa mediante modelos formales y máquinas abstractas, complementando su estudio con implementaciones en Haskell. El enfoque busca fortalecer el razonamiento formal y la comprensión de los mecanismos que sustentan la ejecución de los programas, proporcionando herramientas conceptuales para el análisis y diseño de lenguajes de programación.
+Actualizado al: 23 de diciembre de 2026
 
-## Notas de clase
+**Presentación**
+<p align="justify">En este espacio encontrarás diversos materiales didácticos para el curso de Lenguajes de Programación, entre los que se incluyen notas de clase, presentaciones, boletines de ejercicios y referencias bibliográficas. Estos recursos tienen como propósito acompañar el desarrollo del curso, fortalecer la comprensión de los conceptos y favorecer el aprendizaje autónomo.</p>
+
+## Materiales de clase
+
+<ul>
+	<li>
+		<a href="https://drive.google.com/file/d/1Uz_yEqtvGPow5dJSXRJGT50nfZMhfdii/view?usp=drive_link" target="_blank">
+			Glosario del curso
+		</a>
+	</li>
+</ul>
+
+<table width="100%" border="0" cellpadding="10">
+    <tr style="background-color: rgba(0,0,0,.07);">
+        <td width="10%"><b>Semana</b></td>
+        <td width="30%"><b>Tema</b></td>
+        <td width="30%"><b>Notas</b></td>
+        <td width="30%"><b>Ejercicios</b></td>
+    </tr>
+    <tr>
+    	<td>1</td>
+    	<td>
+    		<a href="https://drive.google.com/file/d/103-xD9d8r6LXGpOi5Uz9GwoG3VutNIhi/view?usp=drive_link" target="_blank">
+    			Panorama de los lenguajes de programación
+    		</a>
+    	</td>
+    	<td>
+    		<a href="https://drive.google.com/file/d/1HQ5sQ2yNUDY3F_6AeV0hKFxl0yWyNoUH/view?usp=drive_link" target="_blank">
+    			1. Historia de los lenguajes de programación
+    		</a><br><br>
+    		<a href="https://drive.google.com/file/d/1UDjAL0oT99abi1o0xzqpPKikooJ5hFFa/view?usp=drive_link" target="_blank">
+    			2. Componentes de los lenguajes de programación
+    		</a><br><br>
+    		<a href="https://drive.google.com/file/d/1hOR7MdCWJ2ahxAm5atQAEXTKh7_WV7ie/view?usp=drive_link" target="_blank">
+    			3. Clasificación de los lenguajes de programación
+    		</a>
+    	</td>
+    	<td>
+    		<a href="https://drive.google.com/file/d/1S6_ylZonuIp9cmPcAgSmmBWC9BHuh-f9/view?usp=drive_link" target="_blank">
+    			Boletín 01
+    		</a><!--<br><br>
+    		Lab. Sesión 01-->
+    	</td>
+</table>
+
+<!--
+<strong>2. Especificación formal de los Lenguajes de Programación</strong>
+
+<ul>
+	<li>2.1. Sintaxis concreta<br>
+        <a href="https://drive.google.com/file/d/1l8QUA4UA1kIvs4etxeWzb5RMbDgLU0rd/view?usp=drive_link" target="_blank">
+			<code><strong>Nota de clase</strong></code>
+		</a> |
+		<a href="https://drive.google.com/file/d/1U1myqX3Ig2kUdFvpO8AAc8rH-6H0-W9p/view?usp=drive_link" target="_blank">
+			<code><strong>Presentación</strong></code> 
+        </a>
+	</li>
+	<li>2.2. Sintaxis abstracta<br>
+        <a href="https://drive.google.com/file/d/1iikTy9Tzhuykk2yXToyhV-Wmj6p2UH4H/view?usp=drive_link" target="_blank">
+			<code><strong>Nota de clase</strong></code>
+		</a> |
+		<a href="https://drive.google.com/file/d/17Kew6HiP5nBn3nL-JRz_V6rHdFjzPuyf/view?usp=drive_link" target="_blank">
+			<code><strong>Presentación</strong></code>
+		</a>
+	</li>
+	<li>2.3. Semántica dinámica<br>
+        <a href="https://drive.google.com/file/d/18yT-kvnuBP09qa5b4GGLlxn9W8oJ4My9/view?usp=drive_link" target="_blank">
+			<code><strong>Nota de clase</strong></code>
+		</a>	
+	</li>
+</ul>
 
 <ol>
-	<li>
-		<a href="https://drive.google.com/file/d/1HQ5sQ2yNUDY3F_6AeV0hKFxl0yWyNoUH/view?usp=drive_link" target="_blank">
-			Historia de los lenguajes de programación
-		</a>
-	</li>
-	<li>
-		<a href="https://drive.google.com/file/d/1UDjAL0oT99abi1o0xzqpPKikooJ5hFFa/view?usp=drive_link" target="_blank">
-			Componentes de los lenguajes de programación
-		</a>
-	</li>
-	<li>
-		<a href="https://drive.google.com/file/d/1hOR7MdCWJ2ahxAm5atQAEXTKh7_WV7ie/view?usp=drive_link" target="_blank">
-			Clasificación de los lenguajes de programación
-		</a>
-	</li>
-	<li>
-		<a href="https://drive.google.com/file/d/1l8QUA4UA1kIvs4etxeWzb5RMbDgLU0rd/view?usp=drive_link" target="_blank">
-			Sintaxis concreta
-		</a>
-	</li>
-	<li>
-		<a href="https://drive.google.com/file/d/1iikTy9Tzhuykk2yXToyhV-Wmj6p2UH4H/view?usp=drive_link" target="_blank">
-			Sintaxis abstracta
-		</a>
-	</li>
-	<li>
-		<a href="https://drive.google.com/file/d/18yT-kvnuBP09qa5b4GGLlxn9W8oJ4My9/view?usp=drive_link" target="_blank">
-			Semántica dinámica
-		</a>
-	</li>
 	<li>
 		<a href="https://drive.google.com/file/d/1-TwLdmH9U_nb546H3bPat5d9gMaWpt2e/view?usp=drive_link" target="_blank">
 			Semántica estática
@@ -141,28 +182,30 @@ Este curso ofrece una introducción a los fundamentos teóricos y prácticos de 
 	</li>
 </ol>
 
-
-## Intérpretes del curso
-
-<ul>
-	<li>
-		<a href="https://github.com/lambdasspace/MINILISP" target="_blank">
-			MiniLisp
-		</a>
-	</li>
-	<li>
-		<a href="https://github.com/manu-msr/tinyc" target="_blank">
-			TinyC
-		</a>
-	</li>
-</ul>
+-->
 
 ## Referencias de consulta
 
-- S. Krishnamurthi, Programming Languages: Application and Interpretation, 2023.
-- B. C. Pierce, Types and Programming Languages, MIT Press, 2002.
-- M. Gabbrielli & S. Martini, Programming Languages: Principles and Paradigms, Springer, 2023.
-- G. Winskel, The Formal Semantics of Programming Languages, MIT Press, 1993.
-- H. R. Nielson & F. Nielson, Semantics with Applications: An Appetizer, Springer, 2007.
-- K. D. Lee, Foundations of Programming Languages, Springer, 2017.
-- A. Igarashi, B. C. Pierce & P. Wadler, “Featherweight Java: A minimal core calculus for Java and GJ,” ACM SIGPLAN Notices, vol. 34, no. 10, pp. 132–146, 1999.
+### Referencias básicas
+
+[1] M. Gabbrielli and S. Martini, *Programming Languages: Principles and Paradigms*, 1st ed. London, U.K.: Springer, 2010, doi: [10.1007/978-1-84882-914-5](https://doi.org/10.1007/978-1-84882-914-5).
+
+[2] M. Gabbrielli and S. Martini, *Programming Languages: Principles and Paradigms*, 2nd ed. Cham, Switzerland: Springer, 2023, doi: [10.1007/978-3-031-34144-1](https://doi.org/10.1007/978-3-031-34144-1).
+
+[3] S. Krishnamurthi, *Programming Languages: Application and Interpretation*, ver. 2007-04-26. Providence, RI, USA: Brown Univ., Apr. 26, 2007. [Online]. Available: [Brown University](https://cs.brown.edu/people/sk/Publications/Books/ProgLangs/2007-04-26/) (accessed Nov. 25, 2026).
+
+[4] B. C. Pierce, *Types and Programming Languages*. Cambridge, MA, USA: MIT Press, 2002.
+
+[5] G. Winskel, *The Formal Semantics of Programming Languages: An Introduction*. Cambridge, MA, USA: MIT Press, 1993.
+
+[6] H. R. Nielson and F. Nielson, *Semantics with Applications: A Formal Introduction*. Chichester, U.K.: Wiley, 1992; rev. online ed., 1999. [Online]. Available: [The Online Books Page](https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp72310) (accessed Nov. 25, 2026).
+
+[7] H. R. Nielson and F. Nielson, *Semantics with Applications: An Appetizer*. London, U.K.: Springer, 2007, doi: [10.1007/978-1-84628-692-6](https://doi.org/10.1007/978-1-84628-692-6).
+
+### Referencias complementarias 
+
+[8] M. Felleisen and M. Flatt, *Programming Languages and Lambda Calculi*, Summer 2006 rev. ver., draft, Jul. 12, 2006. [Online]. Available: [Tufts University](https://www.cs.tufts.edu/~nr/cs257/archive/matthias-felleisen/pl%2Blambda-calculi.pdf) (accessed Nov. 25, 2026).
+
+[9] D. P. Friedman and M. Wand, *Essentials of Programming Languages*, 3rd ed. Cambridge, MA, USA: MIT Press, 2008.
+
+[10] B.-Y. E. Chang, *Principles and Practice of Programming Languages*, course notes, Univ. of Colorado Boulder, Boulder, CO, USA, Sep. 8, 2024. [Online]. Available: [University of Colorado Boulder](https://csci3155.cs.colorado.edu/pppl-course/book/) (accessed Nov. 25, 2026).
