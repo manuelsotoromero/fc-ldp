@@ -1,10 +1,10 @@
 # Lenguajes de Programación
 
-<img src="imagenes/lambda.png" align="right" width="28%" hspace="20" vspace="20">
+<img src="imagenes/lambda.png" align="right" width="26%" hspace="20" vspace="20">
 
 Manuel Soto Romero
 
-Actualizado al: 23 de diciembre de 2026
+Actualizado al: 24 de diciembre de 2026
 
 **Presentación**
 <p align="justify">En este espacio encontrarás diversos materiales didácticos para el curso de Lenguajes de Programación, entre los que se incluyen notas de clase, presentaciones, boletines de ejercicios y referencias bibliográficas. Estos recursos tienen como propósito acompañar el desarrollo del curso, fortalecer la comprensión de los conceptos y favorecer el aprendizaje autónomo.</p>
@@ -50,28 +50,33 @@ Actualizado al: 23 de diciembre de 2026
     		</a>
     	</td>
     </tr>
+    <tr>
+    	<td>2</td>
+    	<td>
+    		<a href="https://drive.google.com/file/d/1b8G8rTt5DqoYLuouCPAEB34m7Oycv643/view?usp=drive_link" target="_blank">
+    			Describiendo un lenguaje: sintaxis
+    		</a>
+    	</td>
+    	<td>
+    		<a href="https://drive.google.com/file/d/1l8QUA4UA1kIvs4etxeWzb5RMbDgLU0rd/view?usp=drive_link" target="_blank">
+    			4. Sintaxis concreta
+    		</a><br><br>
+    		<a href="https://drive.google.com/file/d/1iikTy9Tzhuykk2yXToyhV-Wmj6p2UH4H/view?usp=drive_link" target="_blank">
+    			5. Sintaxis abstracta
+    		</a>
+    	</td>
+    	<td>
+    		<a href="https://drive.google.com/file/d/16rr6dg36aZ-WAudTzBh-sJRp_gW1nElr/view?usp=drive_link" target="_blank">
+    			Boletín 02
+    		</a>
+    	</td>
+    </tr>
 </table>
 
 <!--
 <strong>2. Especificación formal de los Lenguajes de Programación</strong>
 
 <ul>
-	<li>2.1. Sintaxis concreta<br>
-        <a href="https://drive.google.com/file/d/1l8QUA4UA1kIvs4etxeWzb5RMbDgLU0rd/view?usp=drive_link" target="_blank">
-			<code><strong>Nota de clase</strong></code>
-		</a> |
-		<a href="https://drive.google.com/file/d/1U1myqX3Ig2kUdFvpO8AAc8rH-6H0-W9p/view?usp=drive_link" target="_blank">
-			<code><strong>Presentación</strong></code> 
-        </a>
-	</li>
-	<li>2.2. Sintaxis abstracta<br>
-        <a href="https://drive.google.com/file/d/1iikTy9Tzhuykk2yXToyhV-Wmj6p2UH4H/view?usp=drive_link" target="_blank">
-			<code><strong>Nota de clase</strong></code>
-		</a> |
-		<a href="https://drive.google.com/file/d/17Kew6HiP5nBn3nL-JRz_V6rHdFjzPuyf/view?usp=drive_link" target="_blank">
-			<code><strong>Presentación</strong></code>
-		</a>
-	</li>
 	<li>2.3. Semántica dinámica<br>
         <a href="https://drive.google.com/file/d/18yT-kvnuBP09qa5b4GGLlxn9W8oJ4My9/view?usp=drive_link" target="_blank">
 			<code><strong>Nota de clase</strong></code>
